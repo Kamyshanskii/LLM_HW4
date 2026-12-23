@@ -1,0 +1,19 @@
+{
+  "precision": "fp16",
+  "initial_loss_scale": 1.0,
+  "beta": 0.3,
+  "pairs_sha256": "bd420873ee20d66726be0a4abbfc0e4fe4df9010ecbf063749ff582915ca3340",
+  "seed": 42,
+  "smoke": false,
+  "lora": {
+    "rank": 16,
+    "alpha": 32,
+    "dropout": 0.0
+  },
+  "learning_rate": 5e-05,
+  "epochs": 1,
+  "batch": 1,
+  "gradient_accumulation": 4,
+  "model": "Qwen/Qwen3.5-0.8B",
+  "revision": "f35bff78516d5b109092c941393bb6b124723ab1"
+}

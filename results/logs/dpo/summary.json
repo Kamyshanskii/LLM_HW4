@@ -1,0 +1,12 @@
+{
+  "name": "dpo",
+  "method": "DPO",
+  "beta": 0.1,
+  "pairs": 240,
+  "generations": 2000,
+  "new_generations": 0,
+  "train_minutes": 3.403547757166666,
+  "peak_memory_gb": 3.2324891090393066,
+  "resumed": false,
+  "trainable_parameters": 10822656
+}

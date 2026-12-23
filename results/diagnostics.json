@@ -1,0 +1,34 @@
+{
+  "base": {
+    "multiple_markers": 0,
+    "short_reasoning": 86,
+    "correct_but_short": 5,
+    "correct_count": 71,
+    "n": 300,
+    "truncations": 27
+  },
+  "dpo": {
+    "multiple_markers": 2,
+    "short_reasoning": 0,
+    "correct_but_short": 0,
+    "correct_count": 150,
+    "n": 300,
+    "truncations": 70
+  },
+  "dpo_beta03": {
+    "multiple_markers": 0,
+    "short_reasoning": 0,
+    "correct_but_short": 0,
+    "correct_count": 142,
+    "n": 300,
+    "truncations": 56
+  },
+  "grpo": {
+    "multiple_markers": 0,
+    "short_reasoning": 0,
+    "correct_but_short": 0,
+    "correct_count": 156,
+    "n": 300,
+    "truncations": 6
+  }
+}

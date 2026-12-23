@@ -1,0 +1,33 @@
+{
+  "model": "Qwen/Qwen3.5-0.8B",
+  "revision": "f35bff78516d5b109092c941393bb6b124723ab1",
+  "seed": 42,
+  "max_new_tokens": 256,
+  "samples": 4,
+  "prompt": "Solve the following math word problem step by step. Use short, clear calculations. Keep your solution concise. End with exactly one final line in the format #### <number>. Write only the number after ####, without units or extra text.\n\nProblem:\n",
+  "enable_thinking": false,
+  "sample": {
+    "do_sample": true,
+    "temperature": 0.7,
+    "top_p": 0.95,
+    "top_k": 0,
+    "repetition_penalty": 1.0
+  },
+  "greedy": {
+    "do_sample": false,
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "top_k": 0,
+    "repetition_penalty": 1.0
+  },
+  "dtype": "float32",
+  "inference_amp": "float16",
+  "adapter": "runs/main/dpo/adapter",
+  "adapter_hashes": {
+    "adapter_model.safetensors": "801824f60255304439f9b986b85bb910ca5458e7eb9412478ca3fb624b38b532",
+    "adapter_config.json": "fed5d0d22c7ac9cb5a885796b2dbac8f81eee6ba4a540e8e5ca805957dd038ec"
+  },
+  "input_sha256": "6e81b459044e220ed198f35a109005287dcd5d8f1b9f67e339e012f072fcabe2",
+  "batch": 16,
+  "limit": null
+}

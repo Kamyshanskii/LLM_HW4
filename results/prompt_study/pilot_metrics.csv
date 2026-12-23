@@ -1,0 +1,11 @@
+prompt,model,accuracy,answer_share,mean_tokens,truncation_rate
+original,base,0.3125,0.84375,,
+original,dpo,0.53125,0.71875,,
+original,grpo,0.546875,1.0,,
+compact,base,0.40625,0.875,107.921875,0.125
+compact,dpo,0.546875,0.828125,142.421875,0.171875
+compact,grpo,0.515625,0.96875,95.90625,0.03125
+very_compact,base,0.390625,0.953125,119.703125,0.046875
+very_compact,dpo,0.53125,0.890625,141.703125,0.140625
+very_compact,grpo,0.46875,0.984375,115.515625,0.015625
+equations,dpo,0.5,0.875,125.84375,0.125

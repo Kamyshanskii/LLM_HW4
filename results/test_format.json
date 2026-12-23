@@ -1,0 +1,17 @@
+{
+  "base": {
+    "n": 1319,
+    "answer_share": 0.8931008339651251,
+    "strict_format_share": 0.7088703563305534
+  },
+  "dpo": {
+    "n": 1319,
+    "answer_share": 0.7695223654283548,
+    "strict_format_share": 0.7384382107657316
+  },
+  "grpo": {
+    "n": 1319,
+    "answer_share": 0.9499620924943138,
+    "strict_format_share": 0.9408642911296436
+  }
+}

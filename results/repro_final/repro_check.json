@@ -1,0 +1,22 @@
+{
+  "dpo": {
+    "matched": 99,
+    "both_missing": 28,
+    "one_missing": 0,
+    "different_numbers": 1,
+    "n": 128,
+    "share": 0.7734375,
+    "agreement_including_null": 0.9921875,
+    "conditional_numeric_agreement": 0.99
+  },
+  "grpo": {
+    "matched": 115,
+    "both_missing": 7,
+    "one_missing": 2,
+    "different_numbers": 4,
+    "n": 128,
+    "share": 0.8984375,
+    "agreement_including_null": 0.953125,
+    "conditional_numeric_agreement": 0.9663865546218487
+  }
+}

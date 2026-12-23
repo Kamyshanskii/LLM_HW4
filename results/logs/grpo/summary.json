@@ -1,0 +1,11 @@
+{
+  "name": "grpo",
+  "method": "GRPO",
+  "generations": 2000,
+  "new_generations": 2000,
+  "beta": 0.04,
+  "train_minutes": 84.23377020175,
+  "peak_memory_gb": 3.435910701751709,
+  "optimizer_steps": 250,
+  "trainable_parameters": 10822656
+}

@@ -1,0 +1,10 @@
+{
+  "all_correct": 16,
+  "all_wrong": 244,
+  "mixed": 240,
+  "correct": 468,
+  "wrong": 1532,
+  "tasks": 500,
+  "generations": 2000,
+  "pairs": 240
+}

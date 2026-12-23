@@ -1,0 +1,3 @@
+Solve the math problem using only short arithmetic equations and essential calculations. Use at most three lines of calculations. Do not use headings, bullet points, verbose explanations or repeat the question. Finish immediately with #### <number>.
+
+Problem:

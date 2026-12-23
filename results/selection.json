@@ -1,0 +1,4 @@
+{
+  "best_dpo": "dpo",
+  "criterion": "dev accuracy, then answer_share, then beta=0.1"
+}

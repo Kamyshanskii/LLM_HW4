@@ -1,0 +1,26 @@
+{
+  "dpo": {
+    "only_new": 89,
+    "only_base": 10,
+    "p_value": 5.521266925181343e-17,
+    "delta": 0.2633333333333333
+  },
+  "dpo_beta03": {
+    "only_new": 90,
+    "only_base": 19,
+    "p_value": 3.0984729664322627e-12,
+    "delta": 0.23666666666666666
+  },
+  "grpo": {
+    "only_new": 96,
+    "only_base": 11,
+    "p_value": 4.300826607582503e-18,
+    "delta": 0.2833333333333333
+  },
+  "grpo_vs_selected_dpo": {
+    "only_new": 39,
+    "only_base": 33,
+    "p_value": 0.5559977177609708,
+    "delta": 0.020000000000000018
+  }
+}

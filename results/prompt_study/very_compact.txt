@@ -1,0 +1,3 @@
+Solve the math problem using at most five short lines of calculations. Do not repeat the question or explain obvious steps. Keep all intermediate calculations concise. End with exactly one line: #### <number>
+
+Problem:

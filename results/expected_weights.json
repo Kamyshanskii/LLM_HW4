@@ -1,0 +1,10 @@
+{
+  "dpo": {
+    "adapter_config.json": "fed5d0d22c7ac9cb5a885796b2dbac8f81eee6ba4a540e8e5ca805957dd038ec",
+    "adapter_model.safetensors": "801824f60255304439f9b986b85bb910ca5458e7eb9412478ca3fb624b38b532"
+  },
+  "grpo": {
+    "adapter_config.json": "68d654442f5a7dd2b74b91c60c7ebaffcfeaf8e6977fc3b5ab0a713702bef0ba",
+    "adapter_model.safetensors": "0d7c6202171c5191614a681ed232574f0fcbbc246a799541372ffdf2da8be22c"
+  }
+}

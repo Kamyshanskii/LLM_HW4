@@ -1,0 +1,30 @@
+{
+  "base": {
+    "accuracy": 0.23666666666666666,
+    "answer_share": 0.88,
+    "mean_answer_tokens": 78.03666666666666,
+    "truncation_rate": 0.09,
+    "strict_format_share": 0.68
+  },
+  "dpo": {
+    "accuracy": 0.5,
+    "answer_share": 0.78,
+    "mean_answer_tokens": 161.25666666666666,
+    "truncation_rate": 0.23333333333333334,
+    "strict_format_share": 0.76
+  },
+  "dpo_beta03": {
+    "accuracy": 0.47333333333333333,
+    "answer_share": 0.82,
+    "mean_answer_tokens": 145.13,
+    "truncation_rate": 0.18666666666666668,
+    "strict_format_share": 0.81
+  },
+  "grpo": {
+    "accuracy": 0.52,
+    "answer_share": 0.9866666666666667,
+    "mean_answer_tokens": 117.97333333333333,
+    "truncation_rate": 0.02,
+    "strict_format_share": 0.9833333333333333
+  }
+}
